@@ -16,7 +16,7 @@ El presente análisis funcional está basado en los requerimientos funcionales d
 
 Asimismo, el análisis delimita las interacciones y responsabilidades de los usuarios visitantes y del administrador, considerando las condiciones necesarias para acceder a las funcionalidades de la plataforma. Esta definición permitirá representar de manera ordenada los flujos principales, las validaciones, las alternativas y las excepciones que pueden presentarse durante la utilización del sistema.
 
-El análisis funcional incluye los ocho requisitos funcionales establecidos en los TDR: acceso a la plataforma; registro de información del usuario; ingreso de la descripción del activo mediante texto, voz o PDF; procesamiento de lenguaje natural; identificación de materia patentable mediante inteligencia artificial generativa; clasificación de la modalidad de protección; emisión y descarga de reportes de diagnóstico; y orientación complementaria sobre los requisitos y la ruta de registro. Asimismo, contempla la integración mediante mecanismos estandarizados, el enfoque agnóstico respecto del proveedor de IA y la inclusión de los avisos legales correspondientes.
+El análisis funcional incluye los ocho requisitos funcionales establecidos en los TDR: acceso a la plataforma; registro de información del usuario; ingreso de la descripción del activo mediante texto, imágenes o voz; procesamiento de lenguaje natural; identificación de materia patentable mediante inteligencia artificial generativa; clasificación de la modalidad de protección; emisión y descarga de reportes de diagnóstico; y orientación complementaria sobre los requisitos y la ruta de registro. Asimismo, contempla la integración mediante mecanismos estandarizados, el enfoque agnóstico respecto del proveedor de IA y la inclusión de los avisos legales correspondientes.
 
 El alcance también servirá para validar que cada requisito funcional tenga una respuesta dentro del diseño de la solución y pueda ser comprobado durante las pruebas. La documentación resultante facilitará la trazabilidad entre las necesidades descritas en los TDR, los casos de uso, los procesos modelados, los componentes técnicos y los criterios de aceptación que se definan para la construcción del sistema.
 
@@ -50,7 +50,7 @@ El sistema deberá permitir registrar a los usuarios nuevos, almacenando informa
 
 ### RF-03: Ingreso de descripción del activo
 
-El sistema deberá permitir al usuario ingresar la descripción de su creación mediante lenguaje natural, a través de texto, voz o documentos en formato PDF. Asimismo, deberá exigir una longitud mínima de caracteres en la descripción, con el fin de garantizar un contexto suficiente para su procesamiento y análisis.
+El sistema deberá permitir al usuario ingresar la descripción de su creación mediante lenguaje natural, a través de texto, imágenes o voz. Asimismo, deberá exigir una longitud mínima de caracteres en la descripción, con el fin de garantizar un contexto suficiente para su procesamiento y análisis.
 
 ### RF-04: Procesamiento de lenguaje natural
 

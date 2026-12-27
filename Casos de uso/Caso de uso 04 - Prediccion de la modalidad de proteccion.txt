@@ -14,7 +14,7 @@ El usuario obtiene una predicción y un reporte de diagnóstico sobre la modalid
 Flujo principal:
 
 1. El sistema muestra el formulario para ingresar la descripción de la creación.
-2. El usuario ingresa la descripción mediante texto, voz o un documento PDF.
+2. El usuario ingresa la descripción mediante texto, imágenes o voz.
 3. El sistema valida que la descripción cumpla con la longitud mínima requerida.
 4. El sistema muestra el consentimiento específico para el tratamiento de la información personal asociada a la predicción.
 5. El usuario acepta el consentimiento y confirma que desea realizar la predicción.
